@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Game Center</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+  </head>
 
   <body>
     <div class="block">
@@ -28,6 +29,41 @@
             </div>
           </div>
         </div>
-
       </nav>
     </div>
+
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-half">
+          <div class="box">
+            <h2 class="title is-4">Login</h2>
+
+            <?php if (isset($_GET["error"])) { ?>
+              <div class="notification is-danger">
+                <?php echo htmlspecialchars($_GET["error"]); ?>
+              </div>
+            <?php } ?>
+
+            <form action="login_act.php" method="post">
+              <div class="field">
+                <label class="label" for="username">Username</label>
+                <div class="control">
+                  <input class="input" id="username" name="username" type="text" required autocomplete="username">
+                </div>
+              </div>
+
+              <div class="field">
+                <label class="label" for="password">Password</label>
+                <div class="control">
+                  <input class="input" id="password" name="password" type="password" required autocomplete="current-password">
+                </div>
+              </div>
+
+              <button class="button is-primary" type="submit">Login</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

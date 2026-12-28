@@ -1,0 +1,32 @@
+/* Theme */
+:root{--bg:#0b1020;--panel:#141b30;--line:#2a3557;--purple:#7c5cff;--cyan:#35d6ed}
+html,body{background:var(--bg);color:#dfe5f5;font-family:Inter,sans-serif}
+.title,.logo,.price{font-family:'Chakra Petch',sans-serif}
+a{color:var(--cyan)}
+.logo{font-size:1.4rem;font-weight:700;color:#fff}.logo i{color:var(--cyan)}
+.navbar,.footer,.side{background:var(--panel);border-bottom:1px solid var(--line)}
+.box,.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px #0006}
+.button.is-primary{background:var(--purple);border-color:var(--purple);color:#fff}
+.tag.is-primary{background:var(--purple);color:#fff}
+.tag.is-info{background:var(--cyan);color:var(--bg)}
+/* Cards and banners */
+.game{height:100%;overflow:hidden}
+.buy{display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+.banner{display:flex;flex-direction:column;justify-content:flex-end;min-height:180px;height:100%;padding:1.5rem;border-radius:16px;border:1px solid var(--line);background:var(--panel);color:#fff}
+.banner .title{margin-bottom:.25rem;color:#fff}
+.price{font-size:2rem;color:var(--cyan);margin-bottom:1rem}
+.footer{text-align:center}.footer p{margin-bottom:.75rem}
+/* Mobile menu without JavaScript */
+.nav-check,.nav-burger{display:none}
+@media(max-width:1023px){
+.nav-burger{display:flex;margin-left:auto;padding:0 1.25rem;align-items:center;cursor:pointer}
+.nav-check{display:block;position:absolute;opacity:0}
+.nav-check:focus-visible+.nav-burger{outline:2px solid var(--cyan)}
+.navbar-brand:has(.nav-check:checked)+.navbar-menu{display:block;background:var(--panel)}}
+/* Admin */
+.login{min-height:100vh;display:grid;place-items:center;padding:1rem}.login .box{width:100%;max-width:380px}
+.admin{display:grid;grid-template-columns:230px minmax(0,1fr);min-height:100vh}
+.side{padding:1.5rem 1rem;border-right:1px solid var(--line)}.side ul{margin-top:1.5rem}
+.stat{max-width:240px;border-left:4px solid var(--cyan)}
+.table{background:transparent}.actions{white-space:nowrap}
+@media(max-width:768px){.admin{display:block}.side ul{display:flex;flex-wrap:wrap}}
